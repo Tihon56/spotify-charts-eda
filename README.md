@@ -1,5 +1,7 @@
 # Spotify global chart EDA
 
+[English](README.md) | [Русский](README.ru.md)
+
 How long do entries stay in the weekly global Spotify chart, and when can we tell how long they held their best rank? This learning project uses Python, pandas and Matplotlib to explore track-level chart totals. The [executed notebook](notebooks/exploratory_data_analysis.ipynb) includes the analysis in Russian and two charts.
 
 ## Data and method
